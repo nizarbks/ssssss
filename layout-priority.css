@@ -1,0 +1,8 @@
+/* Le formulaire apparaît au milieu : après les premières preuves produit. */
+main { display: flex; flex-direction: column; }
+.hero { order: 1; }
+.proof-bar { order: 2; }
+.uses { order: 3; }
+.order-section { order: 4; }
+.feature-band { order: 5; }
+.details { order: 6; }
